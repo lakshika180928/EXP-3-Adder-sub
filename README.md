@@ -18,9 +18,9 @@ half_add_sub.v	Arithmetic-circuit RTL
 half_add_sub_tb.v	Stimulus and VCD generation
 
 ### Verilog Program
-```
+
 ![image](https://github.com/lakshika180928/EXP-3-Adder-sub/blob/main/Screenshot%202026-11-30%20220135.png)
-```
+
 ### Testbench Program
 
 
